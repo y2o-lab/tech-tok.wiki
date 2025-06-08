@@ -3,6 +3,58 @@
 - 公式ドキュメント: https://qiita.com/api/v2/docs
 - 最新記事フェッチ: https://qiita.com/api/v2/items
 
+- APIレスポンスの構造
+```jsonc
+[
+  {
+    "rendered_body": "string",
+    "body": "string",
+    "coediting": "boolean",
+    "comments_count": "integer",
+    "created_at": "string (ISO 8601)",
+    "group": "object | null",
+    "id": "string",
+    "likes_count": "integer",
+    "private": "boolean",
+    "reactions_count": "integer",
+    "stocks_count": "integer",
+    "tags": [
+      {
+        "name": "string",
+        "versions": "array"
+      }
+    ],
+    "title": "string",
+    "updated_at": "string (ISO 8601)",
+    "url": "string",
+    "user": {
+      "description": "string | null",
+      "facebook_id": "string | null",
+      "followees_count": "integer",
+      "followers_count": "integer",
+      "github_login_name": "string | null",
+      "id": "string",
+      "items_count": "integer",
+      "linkedin_id": "string | null",
+      "location": "string | null",
+      "name": "string | null",
+      "organization": "string | null",
+      "permanent_id": "integer",
+      "profile_image_url": "string",
+      "team_only": "boolean",
+      "twitter_screen_name": "string | null",
+      "website_url": "string | null"
+    },
+    "page_views_count": "integer | null",
+    "team_membership": "object | null",
+    "organization_url_name": "string | null",
+    "slide": "boolean"
+  }
+]
+```
+
+
+
 ## zenn
 - 公式ドキュメント: おそらくない？
 - 最新記事フェッチ: https://zenn.dev/api/articles?order=latest
